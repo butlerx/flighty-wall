@@ -5,10 +5,11 @@ min_version = "2026.9.12"
 # else does. CI names the tools it needs rather than installing this one.
 "pipx:mitmproxy" = "12.2"
 prek             = "0.4"
-rust             = "stable"
+rust             = { version = "stable", mr_boxington = true }
+mr-boxington     = "latest"
 tombi            = "1.11.2"
 zizmor           = "latest"
-shellcheck       = "latest"  # used by actionlint
+shellcheck       = "latest"                                     # used by actionlint
 
 # Only the SQLite driver: the default build also compiles Postgres and MySQL support.
 [tools."cargo:sqlx-cli"]
