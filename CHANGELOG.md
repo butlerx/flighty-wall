@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/butlerx/flighty-wall/compare/v0.1.2...v0.1.3) (2027-01-02)
+
+
+### Bug Fixes
+
+* use mise lockfile revision 3 for forge repository IDs ([db694f5](https://github.com/butlerx/flighty-wall/commit/db694f5f5ebc1dfb153a178af2a86af16499a586))
+
 ## [0.1.2](https://github.com/butlerx/flighty-wall/compare/v0.1.1...v0.1.2) (2026-12-13)
 
 
